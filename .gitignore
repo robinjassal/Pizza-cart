@@ -1,0 +1,12 @@
+node_modules
+build
+dist
+.env
+.env.*
+*.log
+*.lock
+*.swp
+Thumbs.db
+.DS_Store
+npm-debug.log
+/coverage
